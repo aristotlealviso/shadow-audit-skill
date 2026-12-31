@@ -5,3 +5,5 @@ prospects/
 *.pdf
 !example/*.pdf
 __pycache__/
+.env
+.env.*
