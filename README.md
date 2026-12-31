@@ -82,4 +82,6 @@ Check the rules that apply to you before you email strangers (CAN-SPAM in the US
 
 Built by Ace Alviso, Jubilee AI Solutions, https://jubilee-solutions.com
 
+The shadow audit method (an outside-in memo given away as a work sample, followed up on a set cadence) comes from Benjamin Simkin's book *How to Become a CAIO* (AI First Foundations, 2026). This skill is my own implementation of that idea. The wording, templates and scripts here are mine, and nothing is copied from the book.
+
 MIT license. See `LICENSE`.
