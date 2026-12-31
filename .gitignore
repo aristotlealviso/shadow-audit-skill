@@ -1,0 +1,7 @@
+.DS_Store
+# Your own details and your prospect work never belong in a public repo.
+skills/shadow-audit/config.md
+prospects/
+*.pdf
+!example/*.pdf
+__pycache__/

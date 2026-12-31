@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BUSINESS: what I noticed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Change these variables to match your own brand. No box-shadows: some PDF renderers draw them as grey blocks. */
+  @page { size: Letter; margin: 0.7in 0.8in 0.7in; }
+  :root { --ink:#17202a; --accent:#1f6f78; --accent-deep:#14505a; --rule:#c5ced6; --muted:#55606b; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: 10.6pt; line-height: 1.45; margin: 0; }
+  .mast { display:flex; justify-content:space-between; align-items:baseline; border-bottom: 2px solid var(--accent); padding-bottom: 6pt; margin-bottom: 14pt; }
+  .mark { font-family: "Source Serif 4", Georgia, serif; font-size: 11pt; letter-spacing: .02em; font-weight: 700; color: var(--accent-deep); }
+  .date { font-size: 9pt; color: var(--muted); }
+  h1 { font-family: "Source Serif 4", Georgia, serif; font-size: 18pt; line-height: 1.25; margin: 0 0 6pt; font-weight: 700; }
+  .sub { font-size: 9.2pt; color: var(--muted); margin: 0 0 14pt; }
+  h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 12pt; margin: 14pt 0 4pt; color: var(--ink); break-after: avoid; }
+  h2 .n { color: var(--accent-deep); }
+  p { margin: 0 0 6pt; }
+  .finding { border-left: 3px solid var(--accent); padding: 2pt 0 2pt 10pt; margin: 0 0 10pt; break-inside: avoid; }
+  .finding p b { color: var(--accent-deep); }
+  .foot { margin-top: 16pt; border-top: 1px solid var(--rule); padding-top: 6pt; font-size: 9pt; color: var(--muted); display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+  <!-- build_html.py keeps everything above this line and writes the body from memo.md. The body below is a preview only. -->
+  <div class="mast">
+    <div class="mark">YOUR BUSINESS</div>
+    <div class="date">DATE</div>
+  </div>
+
+  <h1>BUSINESS: three things I noticed, and what they're probably costing</h1>
+  <p class="sub">Prepared by YOUR NAME. No charge, no obligation. Built from public information and my own checks as a customer would see you; I have no inside knowledge of your systems.</p>
+
+  <h2>Why I wrote this</h2>
+  <p>WHY PARAGRAPH</p>
+
+  <h2><span class="n">1.</span> FINDING ONE TITLE</h2>
+  <div class="finding">
+    <p><b>What I saw.</b> ...</p>
+    <p><b>What it likely costs.</b> ...</p>
+    <p><b>What I'd do.</b> ...</p>
+  </div>
+
+  <h2>Where I'd start</h2>
+  <p>...</p>
+
+  <div class="foot"><span>YOUR NAME · EMAIL · PHONE</span><span>WEBSITE</span></div>
+</body>
+</html>
